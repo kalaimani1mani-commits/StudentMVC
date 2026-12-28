@@ -5,11 +5,17 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="UTF-8">
     <title>StudentMVC - Student List</title>
 </head>
 <body>
 
     <h2>Student Records (MVC Pattern)</h2>
+
+    <!-- Add New Student Link -->
+    <p>
+        <a href="students?action=new">+ Add New Student</a>
+    </p>
 
     <table border="1" cellpadding="8" cellspacing="0">
 
